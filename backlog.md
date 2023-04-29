@@ -1,2 +1,0 @@
-![image](https://user-images.githubusercontent.com/115215178/235317384-a3cd0ac7-1c14-48e7-a94b-d614cd32f62b.png)
-https://docs.google.com/spreadsheets/d/1BLFtOHwA6poOa8Z4G6llpGotP2EoBC2m_7pXmHUWjAA/edit?hl=ko#gid=0
